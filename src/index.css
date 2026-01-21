@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.btn-navbar {
+    @apply  text-black pt-2 pb-2 p-3 cursor-pointer hover:transform-[scale(1.1)] transition-[0.7s] flex items-center gap-3 select-none;
+}
+
+.page-default {
+    @apply bg-green-200 ml-[clamp(13rem,14vw,20rem)] mt-[clamp(2.75rem,3.5vw,4.25rem)] p-2;
+}
