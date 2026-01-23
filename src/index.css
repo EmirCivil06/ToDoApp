@@ -4,5 +4,9 @@
 }
 
 .page-default {
-    @apply bg-green-200 ml-[clamp(13rem,14vw,20rem)] mt-[clamp(2.75rem,3.5vw,4.25rem)] p-2;
+    @apply ml-[clamp(13rem,14vw,20rem)] mt-[clamp(2.75rem,3.5vw,4.25rem)] p-2 flex flex-col;
+}
+
+.bg{
+    @apply bg-green-200 fixed top-[clamp(2.75rem,3.5vw,4.25rem)] left-[clamp(13rem,14vw,20rem)] h-[calc(100vh-clamp(2.75rem,3.5vw,4.25rem))] w-[calc(100vw-clamp(13rem,14vw,20rem))] -z-50;
 }

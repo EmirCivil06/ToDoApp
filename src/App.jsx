@@ -1,6 +1,6 @@
 import {HashRouter as Router, Route, Routes} from "react-router";
 import Layout from "./components/Layout";
-import {Account, Completed, Home, Important, Planned} from "./components/pages/INDEX"
+import {Account, Completed, Home, Important, Planned, Todos} from "./components/pages/INDEX"
 
 function App() {
 
@@ -9,6 +9,7 @@ function App() {
       <Router>
         <Routes>
           <Route element={<Layout/>}>
+          <Route path="/all-todos" element={<Todos/>}/>
           <Route path="/" element={<Home/>}/>
           <Route path="/completed" element={<Completed/>}/>
           <Route path="/important" element={<Important/>}/>

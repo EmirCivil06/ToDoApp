@@ -1,32 +1,12 @@
 // Gerekli olan element importları
 import { Link } from "react-router";
 import { FaHome, FaCheck, FaRegStar, FaHourglassStart, FaUserCircle } from "react-icons/fa";
-import DropdownList from "./dropdown_components/DropdownList";
-import { useEffect, useState } from "react";
-import DropdownItem from "./dropdown_components/DropdownItem";
 import AddTaskBtn from "./AddTaskButton";
-import { getTodos } from "../api/Api";
+
 // Nav Bar
 export default function NavBar() {
   // Renderlanacak elementler için veri çekilmesi
-  const [data, setData] = useState({lists: []});
-  const [loading, setLoading] = useState(true);
   const iconSize = "clamp(1.2rem,1.2vw,1.6rem)" 
-
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        const response = await getTodos();
-        setData({lists: response.data});
-      } catch (error) {
-        console.error("HATA");
-      } finally {
-        setLoading(false);
-      }
-    } 
-    fetchData();
-  }, []);
-
   return (
     <>
     {/* Ana nav bar */}
@@ -34,7 +14,7 @@ export default function NavBar() {
       <Link to="/">
         <button className="btn-navbar">
           <FaHome size={iconSize}/>
-          Başlangıç
+          Günüm
         </button>
       </Link>
       <Link to="/completed">
@@ -56,16 +36,11 @@ export default function NavBar() {
         </button>
       </Link>
       <hr></hr>
-      <DropdownList
-        listTitle={"Bütün Yapılacaklar"}
-        content={
-          <div>
-            {data.lists.map((item) => (
-              <DropdownItem className="m-2" key={item.id}>{!loading ? item.name : "Yükleniyor..."}</DropdownItem>
-            ))}
-          </div>
-        }
-      />
+      <Link to="/all-todos">
+        <button className="flex pt-2 pb-2 p-3 items-center bg-emerald-300 justify-self-center hover:bg-emerald-500 transition-[0.7s] select-none cursor-pointer rounded-lg">
+          Bütün Yapılacaklar
+        </button>
+      </Link>
       <Link to="/user" className="mt-auto">
         <button className="btn-navbar">
           <FaUserCircle size={"clamp(1.75rem,1.9vw,2.75rem)"} />

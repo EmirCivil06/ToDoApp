@@ -1,48 +1,94 @@
 {
-    "lists": [
+  "items": [
+    {
+      "listId": "chores",
+      "listName": "Chores",
+      "todos": [
         {
-            "id": 1,
-            "name": "Fitness"
+          "id": 1,
+          "taskName": "Clean your desk",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 2,
-            "name": "Chores"
+          "id": 2,
+          "taskName": "Take out trash",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 3,
-            "name": "Chores"
+          "id": 3,
+          "taskName": "Feed the cat",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
+        }
+      ]
+    },
+    {
+      "listId": "fitness",
+      "listName": "Fitness",
+      "todos": [
+        {
+          "id": 1,
+          "taskName": "Go to gym",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 4,
-            "name": "Chores"
+          "id": 2,
+          "taskName": "Talk with your coach",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
+        }
+      ]
+    },
+    {
+      "listId": "job",
+      "listName": "Job",
+      "todos": [
+        {
+          "id": 1,
+          "taskName": "Push the prod code",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 5,
-            "name": "Chores"
+          "id": 2,
+          "taskName": "Resolve the conflict in Git",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 6,
-            "name": "Chores"
-        },        
-        {
-            "id": 7,
-            "name": "Chores"
+          "id": 3,
+          "taskName": "Drink more coffe",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 8,
-            "name": "Chores"
+          "id": 4,
+          "taskName": "Why am I in this company anyways?",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
+        }
+      ]
+    },
+    {
+      "listId": "banking",
+      "listName": "Banking",
+      "todos": [
+        {
+          "id": 1,
+          "taskName": "Check the latest news about finance",
+          "done": false,
+          "due": "December 17, 2026 02:00:00"
         },
         {
-            "id": 9,
-            "name": "Chores"
-        },
-        {
-            "id": 10,
-            "name": "Chores"
-        },
-        {
-            "id": 11,
-            "name": "Chores"
-        }        
-    ]
+          "id": 2,
+          "taskName": "Wait why did I create a list just for this?!",
+          "done": true,
+          "due": "December 17, 2026 02:00:00"
+        }
+      ]
+    }
+  ]
 }
