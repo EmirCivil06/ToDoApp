@@ -9,9 +9,4 @@ const api = axios.create({
 });
 
 export const getLists = () => api.get("items");
-export const getTodos = () =>
-  api.get("items").then(response => {
-    console.log("API Response:", response.data); // Debug log
-    return response.data.flatMap(list => list.todos)
-  });
-export const getListItems = (Id="") => api.get(`items/${Id}`)
+export const fetchList = (listId) => api.get(`items/${listId}`)

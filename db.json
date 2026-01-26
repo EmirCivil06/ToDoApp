@@ -1,20 +1,20 @@
 {
   "items": [
     {
-      "listId": "chores",
+      "listId": "list_1",
       "listName": "Chores",
       "todos": [
         {
           "id": 1,
           "taskName": "Clean your desk",
           "done": false,
-          "due": "December 17, 2026 02:00:00"
+          "due": "2026-01-28T00:00:00"
         },
         {
           "id": 2,
           "taskName": "Take out trash",
           "done": false,
-          "due": "December 17, 2026 02:00:00"
+          "due": "January 29, 2026 00:00:00"
         },
         {
           "id": 3,
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "listId": "fitness",
+      "listId": "list_2",
       "listName": "Fitness",
       "todos": [
         {
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "listId": "job",
+      "listId": "list_3",
       "listName": "Job",
       "todos": [
         {
@@ -62,31 +62,31 @@
           "id": 3,
           "taskName": "Drink more coffe",
           "done": false,
-          "due": "December 17, 2026 02:00:00"
+          "due": "January 27, 2026 00:00:00"
         },
         {
           "id": 4,
           "taskName": "Why am I in this company anyways?",
           "done": false,
-          "due": "December 17, 2026 02:00:00"
+          "due": "January 30, 2026 00:00:00"
         }
       ]
     },
     {
-      "listId": "banking",
+      "listId": "list_4",
       "listName": "Banking",
       "todos": [
         {
           "id": 1,
           "taskName": "Check the latest news about finance",
           "done": false,
-          "due": "December 17, 2026 02:00:00"
+          "due": "January 1, 2026 00:00:00"
         },
         {
           "id": 2,
           "taskName": "Wait why did I create a list just for this?!",
           "done": true,
-          "due": "December 17, 2026 02:00:00"
+          "due": "February 12, 2026 00:00:00"
         }
       ]
     }

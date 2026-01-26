@@ -10,6 +10,7 @@ export default function Todos() {
         try {
             const response = await getLists();
             setData({items: response.data});
+            console.log(response)
         } catch (error){
             console.error(error);      
         }
